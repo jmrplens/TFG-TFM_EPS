@@ -210,6 +210,7 @@ La portada se mantiene siempre en español (formato oficial de la EPS): tipo de 
 | `master-ciencia-datos` | Máster Universitario en Ciencia de Datos |
 | `master-edificacion` | Máster Universitario en Gestión de la Edificación |
 | `master-geologica` | Máster Universitario en Ingeniería Geológica |
+| `master-ia` | Máster Universitario en Inteligencia Artificial |
 | `master-informatica` | Máster Universitario en Ingeniería Informática |
 | `master-materiales` | Máster Universitario en Ingeniería de los Materiales, del Agua y del Terreno |
 | `master-moviles` | Máster Universitario en Desarrollo de Software para Dispositivos Móviles |

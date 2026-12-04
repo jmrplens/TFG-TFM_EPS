@@ -237,6 +237,10 @@
   {Máster~Universitario~en~Ciencia~de~Datos}
   {tfm} {cienciadatos} {blanco} {Color} {Negro}
 
+\__eps_define_titulacion:nnnnnnn {master-ia}
+  {Máster~Universitario~en~Inteligencia~Artificial}
+  {tfm} {masteria} {blanco} {Color} {Negro}
+
 %% ============================================================================
 %% MAPEO DE LOGOS POR TITULACIÓN
 %% ============================================================================
@@ -267,6 +271,8 @@
 \prop_gput:Nnn \g__eps_logos_map_prop {master-ciberseguridad} {LogoMasterCiberseguridad}
 \prop_gput:Nnn \g__eps_logos_map_prop {master-geologica} {LogoMasterGeologica}
 \prop_gput:Nnn \g__eps_logos_map_prop {master-ciencia-datos} {LogoMasterCienciaDatos}
+\prop_gput:Nnn \g__eps_logos_map_prop {master-ia} {LogoMasterIA}
+
 
 %% ============================================================================
 %% FUNCIÓN PARA CONFIGURAR TITULACIÓN
@@ -973,6 +979,8 @@
 \definecolor{ciberseguridad}{RGB}{9,111,192}
 \definecolor{geologica}{RGB}{245,125,0}
 \definecolor{cienciadatos}{RGB}{121,11,21}
+\definecolor{masteria}{RGB}{200,0,0}
+
 
 % Colores para código
 \definecolor{codegreen}{rgb}{0,0.6,0}
