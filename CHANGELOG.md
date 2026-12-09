@@ -7,6 +7,8 @@ y este proyecto adhiere a [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [Sin publicar]
 
+## [2.3.1] - 2026-12-09
+
 ### Añadido
 
 - **Nueva titulación**: Máster Universitario en Inteligencia Artificial
@@ -483,7 +485,8 @@ Esta versión representa una reescritura completa de la plantilla con tecnologí
 - [ ] Temas de color alternativos
 - [ ] Integración con Zotero/Mendeley
 
-[Sin publicar]: https://github.com/jmrplens/TFG-TFM_EPS/compare/v2.3.0...HEAD
+[Sin publicar]: https://github.com/jmrplens/TFG-TFM_EPS/compare/v2.3.1...HEAD
+[2.3.1]: https://github.com/jmrplens/TFG-TFM_EPS/compare/v2.3.0...v2.3.1
 [2.3.0]: https://github.com/jmrplens/TFG-TFM_EPS/compare/v2.2.2...v2.3.0
 [2.2.2]: https://github.com/jmrplens/TFG-TFM_EPS/compare/v2.2.1...v2.2.2
 [2.2.1]: https://github.com/jmrplens/TFG-TFM_EPS/compare/v2.2.0...v2.2.1
