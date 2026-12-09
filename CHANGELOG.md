@@ -7,6 +7,11 @@ y este proyecto adhiere a [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [Sin publicar]
 
+### Añadido
+
+- **Nueva titulación**: Máster Universitario en Inteligencia Artificial
+  (`titulacion = master-ia`), con su color y sus logotipos (#53).
+
 ### Cambiado
 
 - **Financiación**: Ko-fi vuelve como segunda plataforma junto a GitHub
@@ -14,6 +19,17 @@ y este proyecto adhiere a [Versionado Semántico](https://semver.org/lang/es/).
   contacto de las issues.
 - **Documentación**: la guía de accesibilidad cambia PAVE, cuya web dejó de
   responder, por veraPDF, el validador que ya usa la integración continua.
+- **Logotipos vectoriales**: los de los másteres en Inteligencia Artificial y
+  en Ciencia de Datos eran imágenes de mapa de bits (75×70 y 192×250 píxeles)
+  que se pixelaban al ampliar el PDF; ahora son vectoriales. Sus SVG de origen
+  están en `recursos/logos/titulaciones/svg/`.
+
+### Corregido
+
+- **Integración continua**: el job «Compilar ejemplos de la documentación»
+  descarga la imagen de TeX Live sin autenticarse. Con `container:`, el
+  runner hacía `docker login` en ghcr.io con el token del job, y en los PR
+  desde forks ese login fallaba antes de compilar nada.
 
 ## [2.3.0] - 2026-10-03
 
