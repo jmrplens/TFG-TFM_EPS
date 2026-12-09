@@ -87,7 +87,7 @@ acepta, pero no tiene efecto.
 `multimedia`, `quimica`, `robotica`, `teleco`
 
 **Másteres (TFM):** `master-agua`, `master-caminos`, `master-ciberseguridad`,
-`master-ciencia-datos`, `master-edificacion`, `master-geologica`, `master-informatica`,
+`master-ciencia-datos`, `master-edificacion`, `master-geologica`, `master-ia`,`master-informatica`,
 `master-materiales`, `master-moviles`, `master-prevencion`, `master-quimica`,
 `master-robotica`, `master-teleco`, `master-web`
 
