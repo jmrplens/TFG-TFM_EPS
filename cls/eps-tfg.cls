@@ -5,11 +5,11 @@
 %% Autor:    José Manuel Requena Plens
 %% Enlace:   https://github.com/jmrplens/TFG-TFM_EPS
 %% Licencia: MIT
-%% Versión:  2.3.0 (2026/10/03)
+%% Versión:  2.3.1 (2026/12/09)
 %%
 %% -----------------------------------------------------------------------------
 \NeedsTeXFormat{LaTeX2e}[2024/11/01]
-\ProvidesClass{eps-tfg}[2026/10/03 v2.3.0 Clase TFG/TFM EPS Universidad de Alicante]
+\ProvidesClass{eps-tfg}[2026/12/09 v2.3.1 Clase TFG/TFM EPS Universidad de Alicante]
 
 %% ============================================================================
 %% COMPROBACIÓN DEL MOTOR: LuaLaTeX obligatorio
