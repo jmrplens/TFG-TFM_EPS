@@ -30,6 +30,9 @@ y este proyecto adhiere a [Versionado Semántico](https://semver.org/lang/es/).
   descarga la imagen de TeX Live sin autenticarse. Con `container:`, el
   runner hacía `docker login` en ghcr.io con el token del job, y en los PR
   desde forks ese login fallaba antes de compilar nada.
+- **Documentación**: el enlace a pgfplots.net de `docs/FIGURAS_GRAFICAS.md`
+  usa `https://`; por `http://` agotaba el tiempo de espera desde los
+  runners de GitHub y hacía fallar la comprobación de enlaces.
 
 ## [2.3.0] - 2026-10-03
 
