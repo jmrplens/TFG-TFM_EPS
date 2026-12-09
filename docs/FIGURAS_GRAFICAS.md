@@ -1305,7 +1305,7 @@ La plantilla incluye el paquete `pgf-pie` para gráficas circulares.
 | Recurso | Descripción |
 | --------- | ------------- |
 | [TeXample.net TikZ](https://texample.net/tikz/examples/) | Galería de ejemplos TikZ |
-| [pgfplots.net](http://pgfplots.net/) | Ejemplos de PGFPlots |
+| [pgfplots.net](https://pgfplots.net/) | Ejemplos de PGFPlots |
 | [Overleaf: TikZ](https://www.overleaf.com/learn/latex/TikZ_package) | Tutorial completo |
 | [Overleaf: Pgfplots](https://www.overleaf.com/learn/latex/Pgfplots_package) | Tutorial de gráficas |
 

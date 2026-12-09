@@ -273,7 +273,6 @@
 \prop_gput:Nnn \g__eps_logos_map_prop {master-ciencia-datos} {LogoMasterCienciaDatos}
 \prop_gput:Nnn \g__eps_logos_map_prop {master-ia} {LogoMasterIA}
 
-
 %% ============================================================================
 %% FUNCIÓN PARA CONFIGURAR TITULACIÓN
 %% ============================================================================
@@ -980,7 +979,6 @@
 \definecolor{geologica}{RGB}{245,125,0}
 \definecolor{cienciadatos}{RGB}{121,11,21}
 \definecolor{masteria}{RGB}{200,0,0}
-
 
 % Colores para código
 \definecolor{codegreen}{rgb}{0,0.6,0}
